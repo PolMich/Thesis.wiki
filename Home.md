@@ -18,11 +18,15 @@ Momentálně je možné:
 
 1. Klasifikace pacienta dle předepsané anamnézy.
 2. Posouzení možných rizik pacientů na základě hodnoticích škál.
-___
+___¨
 
-## :floppy_disk: Instalace
+## Požadavky
 
+* [:pushpin: Software Requirements](Požadavky)
 
+## Instalace
+
+* [Instalace](Instalace)
 
 ## :envelope: Kontakt
 

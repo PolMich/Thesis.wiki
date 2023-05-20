@@ -22,7 +22,7 @@ ___¨
 
 ## Požadavky
 
-* [:pushpin: Software Requirements](SW-Požadavky)
+* [Software Requirements](SW-Požadavky)
 
 ## Instalace
 

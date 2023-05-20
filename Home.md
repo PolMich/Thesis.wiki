@@ -16,9 +16,13 @@ Informační systém, který má ve zjednodušené formě svým vzhledem a funkc
 
 Momentálně je možné:
 
-1. Klasifikace pacienta dle předepsané anamnézy.
-2. Posouzení možných rizik pacientů na základě hodnoticích škál.
-___¨
+1. Autentifikace prostřednictvím Moodle.
+2. Klasifikace pacienta dle předepsané anamnézy.
+3. Posouzení možných rizik pacientů na základě hodnoticích škál.
+4. Vyhodnocení praktického testu do PDF formy.
+5. Pohodlné nahrání vypracování přímo z prostředí aplikace.
+
+___
 
 ## Požadavky
 
